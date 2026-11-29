@@ -1,0 +1,3310 @@
+[
+  {
+    "generatedPlan": null,
+    "picks": [
+      {
+        "day": "Mon",
+        "dishId": 31,
+        "meal": "breakfast"
+      },
+      {
+        "day": "Mon",
+        "dishId": 123,
+        "meal": "breakfast"
+      },
+      {
+        "day": "Mon",
+        "dishId": 1,
+        "meal": "lunch"
+      },
+      {
+        "day": "Mon",
+        "dishId": 43,
+        "meal": "lunch"
+      },
+      {
+        "day": "Mon",
+        "dishId": 16,
+        "meal": "lunch"
+      },
+      {
+        "day": "Tue",
+        "dishId": 40,
+        "meal": "breakfast"
+      },
+      {
+        "day": "Tue",
+        "dishId": 15,
+        "meal": "lunch"
+      },
+      {
+        "day": "Tue",
+        "dishId": 117,
+        "meal": "lunch"
+      },
+      {
+        "day": "Tue",
+        "dishId": 52,
+        "meal": "lunch"
+      },
+      {
+        "day": "Wed",
+        "dishId": 87,
+        "meal": "breakfast"
+      },
+      {
+        "day": "Wed",
+        "dishId": 123,
+        "meal": "breakfast"
+      },
+      {
+        "day": "Wed",
+        "dishId": 1,
+        "meal": "lunch"
+      },
+      {
+        "day": "Wed",
+        "dishId": 52,
+        "meal": "lunch"
+      },
+      {
+        "day": "Wed",
+        "dishId": 103,
+        "meal": "lunch"
+      },
+      {
+        "day": "Thu",
+        "dishId": 32,
+        "meal": "breakfast"
+      },
+      {
+        "day": "Thu",
+        "dishId": 117,
+        "meal": "lunch"
+      },
+      {
+        "day": "Thu",
+        "dishId": 8,
+        "meal": "lunch"
+      },
+      {
+        "day": "Thu",
+        "dishId": 21,
+        "meal": "lunch"
+      },
+      {
+        "day": "Thu",
+        "dishId": 103,
+        "meal": "lunch"
+      },
+      {
+        "day": "Fri",
+        "dishId": 85,
+        "meal": "breakfast"
+      },
+      {
+        "day": "Fri",
+        "dishId": 123,
+        "meal": "breakfast"
+      },
+      {
+        "day": "Fri",
+        "dishId": 1,
+        "meal": "lunch"
+      },
+      {
+        "day": "Fri",
+        "dishId": 52,
+        "meal": "lunch"
+      },
+      {
+        "day": "Fri",
+        "dishId": 103,
+        "meal": "lunch"
+      },
+      {
+        "day": "Sat",
+        "dishId": 95,
+        "meal": "lunch"
+      },
+      {
+        "day": "Sat",
+        "dishId": 52,
+        "meal": "lunch"
+      },
+      {
+        "day": "Sat",
+        "dishId": 132,
+        "meal": "lunch"
+      }
+    ],
+    "skippedDays": [],
+    "weekStart": "2026-06-08"
+  },
+  {
+    "generatedPlan": null,
+    "picks": [
+      {
+        "day": "Mon",
+        "dishId": 90,
+        "meal": "breakfast"
+      },
+      {
+        "day": "Mon",
+        "dishId": 1,
+        "meal": "lunch"
+      },
+      {
+        "day": "Mon",
+        "dishId": 47,
+        "meal": "lunch"
+      },
+      {
+        "day": "Mon",
+        "dishId": 16,
+        "meal": "lunch"
+      },
+      {
+        "day": "Mon",
+        "dishId": 154,
+        "meal": "fruit"
+      },
+      {
+        "day": "Tue",
+        "dishId": 273,
+        "meal": "breakfast"
+      },
+      {
+        "day": "Tue",
+        "dishId": 140,
+        "meal": "lunch"
+      },
+      {
+        "day": "Tue",
+        "dishId": 65,
+        "meal": "lunch"
+      },
+      {
+        "day": "Tue",
+        "dishId": 21,
+        "meal": "lunch"
+      },
+      {
+        "day": "Tue",
+        "dishId": 103,
+        "meal": "lunch"
+      },
+      {
+        "day": "Tue",
+        "dishId": 155,
+        "meal": "fruit"
+      },
+      {
+        "day": "Wed",
+        "dishId": 38,
+        "meal": "breakfast"
+      },
+      {
+        "day": "Wed",
+        "dishId": 110,
+        "meal": "breakfast"
+      },
+      {
+        "day": "Wed",
+        "dishId": 281,
+        "meal": "breakfast"
+      },
+      {
+        "day": "Wed",
+        "dishId": 219,
+        "meal": "lunch"
+      },
+      {
+        "day": "Wed",
+        "dishId": 274,
+        "meal": "fruit"
+      },
+      {
+        "day": "Thu",
+        "dishId": 31,
+        "meal": "breakfast"
+      },
+      {
+        "day": "Thu",
+        "dishId": 30,
+        "meal": "breakfast"
+      },
+      {
+        "day": "Thu",
+        "dishId": 141,
+        "meal": "lunch"
+      },
+      {
+        "day": "Thu",
+        "dishId": 6,
+        "meal": "lunch"
+      },
+      {
+        "day": "Thu",
+        "dishId": 272,
+        "meal": "lunch"
+      },
+      {
+        "day": "Thu",
+        "dishId": 280,
+        "meal": "fruit"
+      },
+      {
+        "day": "Sat",
+        "dishId": 96,
+        "meal": "lunch"
+      },
+      {
+        "day": "Sat",
+        "dishId": 48,
+        "meal": "lunch"
+      },
+      {
+        "day": "Sat",
+        "dishId": 132,
+        "meal": "lunch"
+      },
+      {
+        "day": "Sat",
+        "dishId": 279,
+        "meal": "fruit"
+      }
+    ],
+    "skippedDays": ["Fri"],
+    "weekStart": "2026-06-15"
+  },
+  {
+    "generatedPlan": null,
+    "picks": [
+      {
+        "day": "Mon",
+        "dishId": 33,
+        "meal": "breakfast"
+      },
+      {
+        "day": "Mon",
+        "dishId": 67,
+        "meal": "lunch"
+      },
+      {
+        "day": "Mon",
+        "dishId": 118,
+        "meal": "lunch"
+      },
+      {
+        "day": "Mon",
+        "dishId": 21,
+        "meal": "lunch"
+      },
+      {
+        "day": "Mon",
+        "dishId": 282,
+        "meal": "lunch"
+      },
+      {
+        "day": "Mon",
+        "dishId": 155,
+        "meal": "fruit"
+      },
+      {
+        "day": "Tue",
+        "dishId": 273,
+        "meal": "breakfast"
+      },
+      {
+        "day": "Tue",
+        "dishId": 117,
+        "meal": "lunch"
+      },
+      {
+        "day": "Tue",
+        "dishId": 254,
+        "meal": "lunch"
+      },
+      {
+        "day": "Tue",
+        "dishId": 276,
+        "meal": "fruit"
+      },
+      {
+        "day": "Wed",
+        "dishId": 33,
+        "meal": "breakfast"
+      },
+      {
+        "day": "Wed",
+        "dishId": 76,
+        "meal": "lunch"
+      },
+      {
+        "day": "Wed",
+        "dishId": 46,
+        "meal": "lunch"
+      },
+      {
+        "day": "Wed",
+        "dishId": 103,
+        "meal": "lunch"
+      },
+      {
+        "day": "Wed",
+        "dishId": 274,
+        "meal": "fruit"
+      },
+      {
+        "day": "Thu",
+        "dishId": 31,
+        "meal": "breakfast"
+      },
+      {
+        "day": "Thu",
+        "dishId": 30,
+        "meal": "breakfast"
+      },
+      {
+        "day": "Thu",
+        "dishId": 161,
+        "meal": "lunch"
+      },
+      {
+        "day": "Thu",
+        "dishId": 272,
+        "meal": "lunch"
+      },
+      {
+        "day": "Thu",
+        "dishId": 280,
+        "meal": "fruit"
+      },
+      {
+        "day": "Fri",
+        "dishId": 36,
+        "meal": "breakfast"
+      },
+      {
+        "day": "Fri",
+        "dishId": 111,
+        "meal": "breakfast"
+      },
+      {
+        "day": "Fri",
+        "dishId": 9,
+        "meal": "lunch"
+      },
+      {
+        "day": "Fri",
+        "dishId": 47,
+        "meal": "lunch"
+      },
+      {
+        "day": "Fri",
+        "dishId": 103,
+        "meal": "lunch"
+      },
+      {
+        "day": "Fri",
+        "dishId": 276,
+        "meal": "fruit"
+      },
+      {
+        "day": "Sat",
+        "dishId": 98,
+        "meal": "lunch"
+      },
+      {
+        "day": "Sat",
+        "dishId": 283,
+        "meal": "lunch"
+      },
+      {
+        "day": "Sat",
+        "dishId": 53,
+        "meal": "lunch"
+      },
+      {
+        "day": "Sat",
+        "dishId": 274,
+        "meal": "fruit"
+      }
+    ],
+    "skippedDays": [],
+    "weekStart": "2026-06-22"
+  },
+  {
+    "generatedPlan": null,
+    "picks": [
+      {
+        "day": "Mon",
+        "dishId": 33,
+        "meal": "breakfast"
+      },
+      {
+        "day": "Mon",
+        "dishId": 118,
+        "meal": "lunch"
+      },
+      {
+        "day": "Mon",
+        "dishId": 65,
+        "meal": "lunch"
+      },
+      {
+        "day": "Mon",
+        "dishId": 25,
+        "meal": "lunch"
+      },
+      {
+        "day": "Mon",
+        "dishId": 103,
+        "meal": "lunch"
+      },
+      {
+        "day": "Mon",
+        "dishId": 274,
+        "meal": "fruit"
+      },
+      {
+        "day": "Tue",
+        "dishId": 32,
+        "meal": "breakfast"
+      },
+      {
+        "day": "Tue",
+        "dishId": 111,
+        "meal": "breakfast"
+      },
+      {
+        "day": "Tue",
+        "dishId": 206,
+        "meal": "lunch"
+      },
+      {
+        "day": "Tue",
+        "dishId": 113,
+        "meal": "lunch"
+      },
+      {
+        "day": "Tue",
+        "dishId": 274,
+        "meal": "fruit"
+      },
+      {
+        "day": "Wed",
+        "dishId": 38,
+        "meal": "breakfast"
+      },
+      {
+        "day": "Wed",
+        "dishId": 112,
+        "meal": "breakfast"
+      },
+      {
+        "day": "Wed",
+        "dishId": 174,
+        "meal": "lunch"
+      },
+      {
+        "day": "Wed",
+        "dishId": 21,
+        "meal": "lunch"
+      },
+      {
+        "day": "Wed",
+        "dishId": 282,
+        "meal": "lunch"
+      },
+      {
+        "day": "Wed",
+        "dishId": 280,
+        "meal": "fruit"
+      },
+      {
+        "day": "Thu",
+        "dishId": 31,
+        "meal": "breakfast"
+      },
+      {
+        "day": "Thu",
+        "dishId": 30,
+        "meal": "breakfast"
+      },
+      {
+        "day": "Thu",
+        "dishId": 118,
+        "meal": "lunch"
+      },
+      {
+        "day": "Thu",
+        "dishId": 8,
+        "meal": "lunch"
+      },
+      {
+        "day": "Thu",
+        "dishId": 103,
+        "meal": "lunch"
+      },
+      {
+        "day": "Thu",
+        "dishId": 275,
+        "meal": "fruit"
+      },
+      {
+        "day": "Fri",
+        "dishId": 36,
+        "meal": "breakfast"
+      },
+      {
+        "day": "Fri",
+        "dishId": 110,
+        "meal": "breakfast"
+      },
+      {
+        "day": "Fri",
+        "dishId": 20,
+        "meal": "lunch"
+      },
+      {
+        "day": "Fri",
+        "dishId": 28,
+        "meal": "lunch"
+      },
+      {
+        "day": "Fri",
+        "dishId": 103,
+        "meal": "lunch"
+      },
+      {
+        "day": "Fri",
+        "dishId": 276,
+        "meal": "fruit"
+      },
+      {
+        "day": "Sat",
+        "dishId": 15,
+        "meal": "lunch"
+      },
+      {
+        "day": "Sat",
+        "dishId": 220,
+        "meal": "lunch"
+      },
+      {
+        "day": "Sat",
+        "dishId": 52,
+        "meal": "lunch"
+      },
+      {
+        "day": "Sat",
+        "dishId": 277,
+        "meal": "fruit"
+      }
+    ],
+    "skippedDays": [],
+    "weekStart": "2026-06-29"
+  },
+  {
+    "generatedPlan": null,
+    "picks": [
+      {
+        "day": "Mon",
+        "dishId": 33,
+        "meal": "breakfast"
+      },
+      {
+        "day": "Mon",
+        "dishId": 101,
+        "meal": "lunch"
+      },
+      {
+        "day": "Mon",
+        "dishId": 103,
+        "meal": "lunch"
+      },
+      {
+        "day": "Mon",
+        "dishId": 52,
+        "meal": "lunch"
+      },
+      {
+        "day": "Mon",
+        "dishId": 274,
+        "meal": "fruit"
+      },
+      {
+        "day": "Tue",
+        "dishId": 273,
+        "meal": "breakfast"
+      },
+      {
+        "day": "Tue",
+        "dishId": 164,
+        "meal": "lunch"
+      },
+      {
+        "day": "Tue",
+        "dishId": 118,
+        "meal": "lunch"
+      },
+      {
+        "day": "Tue",
+        "dishId": 15,
+        "meal": "lunch"
+      },
+      {
+        "day": "Tue",
+        "dishId": 155,
+        "meal": "fruit"
+      },
+      {
+        "day": "Wed",
+        "dishId": 284,
+        "meal": "breakfast"
+      },
+      {
+        "day": "Wed",
+        "dishId": 6,
+        "meal": "lunch"
+      },
+      {
+        "day": "Wed",
+        "dishId": 272,
+        "meal": "lunch"
+      },
+      {
+        "day": "Wed",
+        "dishId": 52,
+        "meal": "lunch"
+      },
+      {
+        "day": "Wed",
+        "dishId": 274,
+        "meal": "fruit"
+      },
+      {
+        "day": "Thu",
+        "dishId": 31,
+        "meal": "breakfast"
+      },
+      {
+        "day": "Thu",
+        "dishId": 30,
+        "meal": "breakfast"
+      },
+      {
+        "day": "Thu",
+        "dishId": 236,
+        "meal": "lunch"
+      },
+      {
+        "day": "Thu",
+        "dishId": 26,
+        "meal": "lunch"
+      },
+      {
+        "day": "Thu",
+        "dishId": 103,
+        "meal": "lunch"
+      },
+      {
+        "day": "Thu",
+        "dishId": 275,
+        "meal": "fruit"
+      },
+      {
+        "day": "Fri",
+        "dishId": 82,
+        "meal": "breakfast"
+      },
+      {
+        "day": "Fri",
+        "dishId": 30,
+        "meal": "breakfast"
+      },
+      {
+        "day": "Fri",
+        "dishId": 76,
+        "meal": "lunch"
+      },
+      {
+        "day": "Fri",
+        "dishId": 103,
+        "meal": "lunch"
+      },
+      {
+        "day": "Fri",
+        "dishId": 276,
+        "meal": "fruit"
+      },
+      {
+        "day": "Sat",
+        "dishId": 118,
+        "meal": "lunch"
+      },
+      {
+        "day": "Sat",
+        "dishId": 179,
+        "meal": "lunch"
+      },
+      {
+        "day": "Sat",
+        "dishId": 69,
+        "meal": "lunch"
+      },
+      {
+        "day": "Sat",
+        "dishId": 277,
+        "meal": "fruit"
+      }
+    ],
+    "skippedDays": [],
+    "weekStart": "2026-07-06"
+  },
+  {
+    "generatedPlan": null,
+    "picks": [
+      {
+        "day": "Mon",
+        "dishId": 32,
+        "meal": "breakfast"
+      },
+      {
+        "day": "Mon",
+        "dishId": 112,
+        "meal": "breakfast"
+      },
+      {
+        "day": "Mon",
+        "dishId": 2,
+        "meal": "lunch"
+      },
+      {
+        "day": "Mon",
+        "dishId": 151,
+        "meal": "lunch"
+      },
+      {
+        "day": "Mon",
+        "dishId": 278,
+        "meal": "fruit"
+      },
+      {
+        "day": "Tue",
+        "dishId": 273,
+        "meal": "breakfast"
+      },
+      {
+        "day": "Tue",
+        "dishId": 165,
+        "meal": "lunch"
+      },
+      {
+        "day": "Tue",
+        "dishId": 279,
+        "meal": "fruit"
+      },
+      {
+        "day": "Wed",
+        "dishId": 36,
+        "meal": "breakfast"
+      },
+      {
+        "day": "Wed",
+        "dishId": 110,
+        "meal": "breakfast"
+      },
+      {
+        "day": "Wed",
+        "dishId": 4,
+        "meal": "lunch"
+      },
+      {
+        "day": "Wed",
+        "dishId": 103,
+        "meal": "lunch"
+      },
+      {
+        "day": "Wed",
+        "dishId": 49,
+        "meal": "lunch"
+      },
+      {
+        "day": "Wed",
+        "dishId": 280,
+        "meal": "fruit"
+      },
+      {
+        "day": "Thu",
+        "dishId": 87,
+        "meal": "breakfast"
+      },
+      {
+        "day": "Thu",
+        "dishId": 30,
+        "meal": "breakfast"
+      },
+      {
+        "day": "Thu",
+        "dishId": 118,
+        "meal": "lunch"
+      },
+      {
+        "day": "Thu",
+        "dishId": 99,
+        "meal": "lunch"
+      },
+      {
+        "day": "Thu",
+        "dishId": 154,
+        "meal": "fruit"
+      },
+      {
+        "day": "Fri",
+        "dishId": 38,
+        "meal": "breakfast"
+      },
+      {
+        "day": "Fri",
+        "dishId": 111,
+        "meal": "breakfast"
+      },
+      {
+        "day": "Fri",
+        "dishId": 134,
+        "meal": "lunch"
+      },
+      {
+        "day": "Fri",
+        "dishId": 103,
+        "meal": "lunch"
+      },
+      {
+        "day": "Fri",
+        "dishId": 155,
+        "meal": "fruit"
+      },
+      {
+        "day": "Sat",
+        "dishId": 50,
+        "meal": "lunch"
+      },
+      {
+        "day": "Sat",
+        "dishId": 52,
+        "meal": "lunch"
+      },
+      {
+        "day": "Sat",
+        "dishId": 144,
+        "meal": "lunch"
+      },
+      {
+        "day": "Sat",
+        "dishId": 274,
+        "meal": "fruit"
+      }
+    ],
+    "skippedDays": [],
+    "weekStart": "2026-07-13"
+  },
+  {
+    "generatedPlan": null,
+    "picks": [
+      {
+        "day": "Mon",
+        "dishId": 234,
+        "meal": "breakfast"
+      },
+      {
+        "day": "Mon",
+        "dishId": 133,
+        "meal": "breakfast"
+      },
+      {
+        "day": "Mon",
+        "dishId": 163,
+        "meal": "lunch"
+      },
+      {
+        "day": "Mon",
+        "dishId": 275,
+        "meal": "fruit"
+      },
+      {
+        "day": "Tue",
+        "dishId": 30,
+        "meal": "breakfast"
+      },
+      {
+        "day": "Tue",
+        "dishId": 110,
+        "meal": "breakfast"
+      },
+      {
+        "day": "Tue",
+        "dishId": 246,
+        "meal": "lunch"
+      },
+      {
+        "day": "Tue",
+        "dishId": 287,
+        "meal": "lunch"
+      },
+      {
+        "day": "Tue",
+        "dishId": 280,
+        "meal": "fruit"
+      },
+      {
+        "day": "Wed",
+        "dishId": 273,
+        "meal": "breakfast"
+      },
+      {
+        "day": "Wed",
+        "dishId": 284,
+        "meal": "lunch"
+      },
+      {
+        "day": "Wed",
+        "dishId": 113,
+        "meal": "lunch"
+      },
+      {
+        "day": "Wed",
+        "dishId": 274,
+        "meal": "fruit"
+      },
+      {
+        "day": "Thu",
+        "dishId": 30,
+        "meal": "breakfast"
+      },
+      {
+        "day": "Thu",
+        "dishId": 111,
+        "meal": "breakfast"
+      },
+      {
+        "day": "Thu",
+        "dishId": 141,
+        "meal": "lunch"
+      },
+      {
+        "day": "Thu",
+        "dishId": 103,
+        "meal": "lunch"
+      },
+      {
+        "day": "Thu",
+        "dishId": 65,
+        "meal": "lunch"
+      },
+      {
+        "day": "Thu",
+        "dishId": 279,
+        "meal": "fruit"
+      },
+      {
+        "day": "Fri",
+        "dishId": 32,
+        "meal": "breakfast"
+      },
+      {
+        "day": "Fri",
+        "dishId": 111,
+        "meal": "breakfast"
+      },
+      {
+        "day": "Fri",
+        "dishId": 54,
+        "meal": "lunch"
+      },
+      {
+        "day": "Fri",
+        "dishId": 103,
+        "meal": "lunch"
+      },
+      {
+        "day": "Fri",
+        "dishId": 280,
+        "meal": "fruit"
+      },
+      {
+        "day": "Sat",
+        "dishId": 183,
+        "meal": "lunch"
+      },
+      {
+        "day": "Sat",
+        "dishId": 132,
+        "meal": "lunch"
+      },
+      {
+        "day": "Sat",
+        "dishId": 274,
+        "meal": "fruit"
+      }
+    ],
+    "skippedDays": [],
+    "weekStart": "2026-07-20"
+  },
+  {
+    "generatedPlan": null,
+    "picks": [
+      {
+        "day": "Wed",
+        "dishId": 30,
+        "meal": "breakfast"
+      },
+      {
+        "day": "Wed",
+        "dishId": 110,
+        "meal": "breakfast"
+      },
+      {
+        "day": "Wed",
+        "dishId": 164,
+        "meal": "lunch"
+      },
+      {
+        "day": "Wed",
+        "dishId": 113,
+        "meal": "lunch"
+      },
+      {
+        "day": "Wed",
+        "dishId": 154,
+        "meal": "fruit"
+      },
+      {
+        "day": "Thu",
+        "dishId": 34,
+        "meal": "breakfast"
+      },
+      {
+        "day": "Thu",
+        "dishId": 30,
+        "meal": "breakfast"
+      },
+      {
+        "day": "Thu",
+        "dishId": 2,
+        "meal": "lunch"
+      },
+      {
+        "day": "Thu",
+        "dishId": 103,
+        "meal": "lunch"
+      },
+      {
+        "day": "Thu",
+        "dishId": 155,
+        "meal": "fruit"
+      },
+      {
+        "day": "Fri",
+        "dishId": 38,
+        "meal": "breakfast"
+      },
+      {
+        "day": "Fri",
+        "dishId": 112,
+        "meal": "breakfast"
+      },
+      {
+        "day": "Fri",
+        "dishId": 101,
+        "meal": "lunch"
+      },
+      {
+        "day": "Fri",
+        "dishId": 103,
+        "meal": "lunch"
+      },
+      {
+        "day": "Fri",
+        "dishId": 118,
+        "meal": "lunch"
+      },
+      {
+        "day": "Fri",
+        "dishId": 278,
+        "meal": "fruit"
+      },
+      {
+        "day": "Sat",
+        "dishId": 81,
+        "meal": "lunch"
+      },
+      {
+        "day": "Sat",
+        "dishId": 113,
+        "meal": "lunch"
+      },
+      {
+        "day": "Sat",
+        "dishId": 131,
+        "meal": "lunch"
+      },
+      {
+        "day": "Sat",
+        "dishId": 274,
+        "meal": "fruit"
+      }
+    ],
+    "skippedDays": ["Mon", "Tue"],
+    "weekStart": "2026-08-03"
+  },
+  {
+    "generatedPlan": null,
+    "picks": [
+      {
+        "day": "Tue",
+        "dishId": 30,
+        "meal": "breakfast"
+      },
+      {
+        "day": "Tue",
+        "dishId": 111,
+        "meal": "breakfast"
+      },
+      {
+        "day": "Tue",
+        "dishId": 233,
+        "meal": "lunch"
+      },
+      {
+        "day": "Tue",
+        "dishId": 288,
+        "meal": "lunch"
+      },
+      {
+        "day": "Tue",
+        "dishId": 151,
+        "meal": "lunch"
+      },
+      {
+        "day": "Tue",
+        "dishId": 277,
+        "meal": "fruit"
+      },
+      {
+        "day": "Wed",
+        "dishId": 34,
+        "meal": "breakfast"
+      },
+      {
+        "day": "Wed",
+        "dishId": 174,
+        "meal": "lunch"
+      },
+      {
+        "day": "Wed",
+        "dishId": 282,
+        "meal": "lunch"
+      },
+      {
+        "day": "Wed",
+        "dishId": 23,
+        "meal": "lunch"
+      },
+      {
+        "day": "Wed",
+        "dishId": 155,
+        "meal": "fruit"
+      },
+      {
+        "day": "Thu",
+        "dishId": 273,
+        "meal": "breakfast"
+      },
+      {
+        "day": "Thu",
+        "dishId": 141,
+        "meal": "lunch"
+      },
+      {
+        "day": "Thu",
+        "dishId": 103,
+        "meal": "lunch"
+      },
+      {
+        "day": "Thu",
+        "dishId": 261,
+        "meal": "lunch"
+      },
+      {
+        "day": "Thu",
+        "dishId": 279,
+        "meal": "fruit"
+      },
+      {
+        "day": "Fri",
+        "dishId": 39,
+        "meal": "breakfast"
+      },
+      {
+        "day": "Fri",
+        "dishId": 30,
+        "meal": "breakfast"
+      },
+      {
+        "day": "Fri",
+        "dishId": 235,
+        "meal": "lunch"
+      },
+      {
+        "day": "Fri",
+        "dishId": 103,
+        "meal": "lunch"
+      },
+      {
+        "day": "Fri",
+        "dishId": 135,
+        "meal": "lunch"
+      },
+      {
+        "day": "Fri",
+        "dishId": 280,
+        "meal": "fruit"
+      },
+      {
+        "day": "Sat",
+        "dishId": 285,
+        "meal": "lunch"
+      },
+      {
+        "day": "Sat",
+        "dishId": 237,
+        "meal": "lunch"
+      },
+      {
+        "day": "Sat",
+        "dishId": 286,
+        "meal": "lunch"
+      },
+      {
+        "day": "Sat",
+        "dishId": 154,
+        "meal": "fruit"
+      }
+    ],
+    "skippedDays": ["Mon"],
+    "weekStart": "2026-08-10"
+  },
+  {
+    "generatedPlan": null,
+    "picks": [
+      {
+        "day": "Mon",
+        "dishId": 273,
+        "meal": "breakfast"
+      },
+      {
+        "day": "Mon",
+        "dishId": 166,
+        "meal": "lunch"
+      },
+      {
+        "day": "Mon",
+        "dishId": 276,
+        "meal": "fruit"
+      },
+      {
+        "day": "Tue",
+        "dishId": 271,
+        "meal": "breakfast"
+      },
+      {
+        "day": "Tue",
+        "dishId": 30,
+        "meal": "breakfast"
+      },
+      {
+        "day": "Tue",
+        "dishId": 133,
+        "meal": "breakfast"
+      },
+      {
+        "day": "Tue",
+        "dishId": 169,
+        "meal": "lunch"
+      },
+      {
+        "day": "Tue",
+        "dishId": 113,
+        "meal": "lunch"
+      },
+      {
+        "day": "Tue",
+        "dishId": 275,
+        "meal": "fruit"
+      },
+      {
+        "day": "Wed",
+        "dishId": 36,
+        "meal": "breakfast"
+      },
+      {
+        "day": "Wed",
+        "dishId": 110,
+        "meal": "breakfast"
+      },
+      {
+        "day": "Wed",
+        "dishId": 5,
+        "meal": "lunch"
+      },
+      {
+        "day": "Wed",
+        "dishId": 103,
+        "meal": "lunch"
+      },
+      {
+        "day": "Wed",
+        "dishId": 10,
+        "meal": "lunch"
+      },
+      {
+        "day": "Wed",
+        "dishId": 274,
+        "meal": "fruit"
+      },
+      {
+        "day": "Thu",
+        "dishId": 86,
+        "meal": "breakfast"
+      },
+      {
+        "day": "Thu",
+        "dishId": 30,
+        "meal": "breakfast"
+      },
+      {
+        "day": "Thu",
+        "dishId": 118,
+        "meal": "lunch"
+      },
+      {
+        "day": "Thu",
+        "dishId": 103,
+        "meal": "lunch"
+      },
+      {
+        "day": "Thu",
+        "dishId": 23,
+        "meal": "lunch"
+      },
+      {
+        "day": "Thu",
+        "dishId": 278,
+        "meal": "fruit"
+      },
+      {
+        "day": "Fri",
+        "dishId": 32,
+        "meal": "breakfast"
+      },
+      {
+        "day": "Fri",
+        "dishId": 112,
+        "meal": "breakfast"
+      },
+      {
+        "day": "Fri",
+        "dishId": 99,
+        "meal": "lunch"
+      },
+      {
+        "day": "Fri",
+        "dishId": 52,
+        "meal": "lunch"
+      },
+      {
+        "day": "Fri",
+        "dishId": 154,
+        "meal": "fruit"
+      },
+      {
+        "day": "Sat",
+        "dishId": 159,
+        "meal": "lunch"
+      },
+      {
+        "day": "Sat",
+        "dishId": 173,
+        "meal": "lunch"
+      },
+      {
+        "day": "Sat",
+        "dishId": 215,
+        "meal": "lunch"
+      },
+      {
+        "day": "Sat",
+        "dishId": 155,
+        "meal": "fruit"
+      }
+    ],
+    "skippedDays": [],
+    "weekStart": "2026-08-24"
+  },
+  {
+    "generatedPlan": [
+      {
+        "day": "Mon",
+        "dishId": 30,
+        "meal": "breakfast"
+      },
+      {
+        "day": "Mon",
+        "dishId": 110,
+        "meal": "breakfast"
+      },
+      {
+        "day": "Mon",
+        "dishId": 240,
+        "meal": "lunch"
+      },
+      {
+        "day": "Mon",
+        "dishId": 103,
+        "meal": "lunch"
+      },
+      {
+        "day": "Mon",
+        "dishId": 219,
+        "meal": "lunch"
+      },
+      {
+        "day": "Mon",
+        "dishId": 280,
+        "meal": "fruit"
+      },
+      {
+        "day": "Tue",
+        "dishId": 31,
+        "meal": "breakfast"
+      },
+      {
+        "day": "Tue",
+        "dishId": 1,
+        "meal": "lunch"
+      },
+      {
+        "day": "Tue",
+        "dishId": 103,
+        "meal": "lunch"
+      },
+      {
+        "day": "Tue",
+        "dishId": 52,
+        "meal": "lunch"
+      },
+      {
+        "day": "Tue",
+        "dishId": 155,
+        "meal": "fruit"
+      },
+      {
+        "day": "Wed",
+        "dishId": 38,
+        "meal": "breakfast"
+      },
+      {
+        "day": "Wed",
+        "dishId": 111,
+        "meal": "breakfast"
+      },
+      {
+        "day": "Wed",
+        "dishId": 117,
+        "meal": "lunch"
+      },
+      {
+        "day": "Wed",
+        "dishId": 282,
+        "meal": "lunch"
+      },
+      {
+        "day": "Wed",
+        "dishId": 6,
+        "meal": "lunch"
+      },
+      {
+        "day": "Wed",
+        "dishId": 279,
+        "meal": "fruit"
+      },
+      {
+        "day": "Thu",
+        "dishId": 273,
+        "meal": "breakfast"
+      },
+      {
+        "day": "Thu",
+        "dishId": 30,
+        "meal": "breakfast"
+      },
+      {
+        "day": "Thu",
+        "dishId": 16,
+        "meal": "lunch"
+      },
+      {
+        "day": "Thu",
+        "dishId": 274,
+        "meal": "fruit"
+      },
+      {
+        "day": "Fri",
+        "dishId": 33,
+        "meal": "breakfast"
+      },
+      {
+        "day": "Fri",
+        "dishId": 8,
+        "meal": "lunch"
+      },
+      {
+        "day": "Fri",
+        "dishId": 272,
+        "meal": "lunch"
+      },
+      {
+        "day": "Fri",
+        "dishId": 4,
+        "meal": "lunch"
+      },
+      {
+        "day": "Fri",
+        "dishId": 277,
+        "meal": "fruit"
+      },
+      {
+        "day": "Sat",
+        "dishId": 95,
+        "meal": "lunch"
+      },
+      {
+        "day": "Sat",
+        "dishId": 132,
+        "meal": "lunch"
+      },
+      {
+        "day": "Sat",
+        "dishId": 52,
+        "meal": "lunch"
+      },
+      {
+        "day": "Sat",
+        "dishId": 154,
+        "meal": "fruit"
+      }
+    ],
+    "picks": [
+      {
+        "day": "Mon",
+        "dishId": 30,
+        "meal": "breakfast"
+      },
+      {
+        "day": "Mon",
+        "dishId": 110,
+        "meal": "breakfast"
+      },
+      {
+        "day": "Mon",
+        "dishId": 240,
+        "meal": "lunch"
+      },
+      {
+        "day": "Mon",
+        "dishId": 103,
+        "meal": "lunch"
+      },
+      {
+        "day": "Mon",
+        "dishId": 219,
+        "meal": "lunch"
+      },
+      {
+        "day": "Mon",
+        "dishId": 280,
+        "meal": "fruit"
+      },
+      {
+        "day": "Tue",
+        "dishId": 31,
+        "meal": "breakfast"
+      },
+      {
+        "day": "Tue",
+        "dishId": 52,
+        "meal": "lunch"
+      },
+      {
+        "day": "Tue",
+        "dishId": 99,
+        "meal": "lunch"
+      },
+      {
+        "day": "Tue",
+        "dishId": 155,
+        "meal": "fruit"
+      },
+      {
+        "day": "Wed",
+        "dishId": 38,
+        "meal": "breakfast"
+      },
+      {
+        "day": "Wed",
+        "dishId": 111,
+        "meal": "breakfast"
+      },
+      {
+        "day": "Wed",
+        "dishId": 118,
+        "meal": "lunch"
+      },
+      {
+        "day": "Wed",
+        "dishId": 282,
+        "meal": "lunch"
+      },
+      {
+        "day": "Wed",
+        "dishId": 174,
+        "meal": "lunch"
+      },
+      {
+        "day": "Wed",
+        "dishId": 279,
+        "meal": "fruit"
+      },
+      {
+        "day": "Thu",
+        "dishId": 273,
+        "meal": "breakfast"
+      },
+      {
+        "day": "Thu",
+        "dishId": 30,
+        "meal": "breakfast"
+      },
+      {
+        "day": "Thu",
+        "dishId": 16,
+        "meal": "lunch"
+      },
+      {
+        "day": "Thu",
+        "dishId": 118,
+        "meal": "lunch"
+      },
+      {
+        "day": "Thu",
+        "dishId": 274,
+        "meal": "fruit"
+      },
+      {
+        "day": "Fri",
+        "dishId": 33,
+        "meal": "breakfast"
+      },
+      {
+        "day": "Fri",
+        "dishId": 8,
+        "meal": "lunch"
+      },
+      {
+        "day": "Fri",
+        "dishId": 272,
+        "meal": "lunch"
+      },
+      {
+        "day": "Fri",
+        "dishId": 121,
+        "meal": "lunch"
+      },
+      {
+        "day": "Fri",
+        "dishId": 277,
+        "meal": "fruit"
+      },
+      {
+        "day": "Sat",
+        "dishId": 95,
+        "meal": "lunch"
+      },
+      {
+        "day": "Sat",
+        "dishId": 132,
+        "meal": "lunch"
+      },
+      {
+        "day": "Sat",
+        "dishId": 52,
+        "meal": "lunch"
+      },
+      {
+        "day": "Sat",
+        "dishId": 154,
+        "meal": "fruit"
+      }
+    ],
+    "skippedDays": [],
+    "weekStart": "2026-09-07"
+  },
+  {
+    "generatedPlan": [
+      {
+        "day": "Mon",
+        "dishId": 87,
+        "meal": "breakfast"
+      },
+      {
+        "day": "Mon",
+        "dishId": 30,
+        "meal": "breakfast"
+      },
+      {
+        "day": "Mon",
+        "dishId": 15,
+        "meal": "lunch"
+      },
+      {
+        "day": "Mon",
+        "dishId": 155,
+        "meal": "fruit"
+      },
+      {
+        "day": "Tue",
+        "dishId": 85,
+        "meal": "breakfast"
+      },
+      {
+        "day": "Tue",
+        "dishId": 72,
+        "meal": "lunch"
+      },
+      {
+        "day": "Tue",
+        "dishId": 103,
+        "meal": "lunch"
+      },
+      {
+        "day": "Tue",
+        "dishId": 21,
+        "meal": "lunch"
+      },
+      {
+        "day": "Tue",
+        "dishId": 278,
+        "meal": "fruit"
+      },
+      {
+        "day": "Wed",
+        "dishId": 31,
+        "meal": "breakfast"
+      },
+      {
+        "day": "Wed",
+        "dishId": 65,
+        "meal": "lunch"
+      },
+      {
+        "day": "Wed",
+        "dishId": 103,
+        "meal": "lunch"
+      },
+      {
+        "day": "Wed",
+        "dishId": 163,
+        "meal": "lunch"
+      },
+      {
+        "day": "Wed",
+        "dishId": 276,
+        "meal": "fruit"
+      },
+      {
+        "day": "Thu",
+        "dishId": 273,
+        "meal": "breakfast"
+      },
+      {
+        "day": "Thu",
+        "dishId": 30,
+        "meal": "breakfast"
+      },
+      {
+        "day": "Thu",
+        "dishId": 76,
+        "meal": "lunch"
+      },
+      {
+        "day": "Thu",
+        "dishId": 103,
+        "meal": "lunch"
+      },
+      {
+        "day": "Thu",
+        "dishId": 275,
+        "meal": "fruit"
+      },
+      {
+        "day": "Fri",
+        "dishId": 40,
+        "meal": "breakfast"
+      },
+      {
+        "day": "Fri",
+        "dishId": 140,
+        "meal": "lunch"
+      },
+      {
+        "day": "Fri",
+        "dishId": 151,
+        "meal": "lunch"
+      },
+      {
+        "day": "Fri",
+        "dishId": 274,
+        "meal": "fruit"
+      },
+      {
+        "day": "Sat",
+        "dishId": 96,
+        "meal": "lunch"
+      },
+      {
+        "day": "Sat",
+        "dishId": 53,
+        "meal": "lunch"
+      },
+      {
+        "day": "Sat",
+        "dishId": 48,
+        "meal": "lunch"
+      },
+      {
+        "day": "Sat",
+        "dishId": 280,
+        "meal": "fruit"
+      }
+    ],
+    "picks": [
+      {
+        "day": "Mon",
+        "dishId": 87,
+        "meal": "breakfast"
+      },
+      {
+        "day": "Mon",
+        "dishId": 30,
+        "meal": "breakfast"
+      },
+      {
+        "day": "Mon",
+        "dishId": 15,
+        "meal": "lunch"
+      },
+      {
+        "day": "Mon",
+        "dishId": 155,
+        "meal": "fruit"
+      },
+      {
+        "day": "Tue",
+        "dishId": 85,
+        "meal": "breakfast"
+      },
+      {
+        "day": "Tue",
+        "dishId": 72,
+        "meal": "lunch"
+      },
+      {
+        "day": "Tue",
+        "dishId": 103,
+        "meal": "lunch"
+      },
+      {
+        "day": "Tue",
+        "dishId": 21,
+        "meal": "lunch"
+      },
+      {
+        "day": "Tue",
+        "dishId": 117,
+        "meal": "lunch"
+      },
+      {
+        "day": "Tue",
+        "dishId": 280,
+        "meal": "fruit"
+      },
+      {
+        "day": "Wed",
+        "dishId": 38,
+        "meal": "breakfast"
+      },
+      {
+        "day": "Wed",
+        "dishId": 65,
+        "meal": "lunch"
+      },
+      {
+        "day": "Wed",
+        "dishId": 103,
+        "meal": "lunch"
+      },
+      {
+        "day": "Wed",
+        "dishId": 163,
+        "meal": "lunch"
+      },
+      {
+        "day": "Wed",
+        "dishId": 276,
+        "meal": "fruit"
+      },
+      {
+        "day": "Thu",
+        "dishId": 273,
+        "meal": "breakfast"
+      },
+      {
+        "day": "Thu",
+        "dishId": 30,
+        "meal": "breakfast"
+      },
+      {
+        "day": "Thu",
+        "dishId": 9,
+        "meal": "lunch"
+      },
+      {
+        "day": "Thu",
+        "dishId": 103,
+        "meal": "lunch"
+      },
+      {
+        "day": "Thu",
+        "dishId": 117,
+        "meal": "lunch"
+      },
+      {
+        "day": "Thu",
+        "dishId": 275,
+        "meal": "fruit"
+      },
+      {
+        "day": "Fri",
+        "dishId": 82,
+        "meal": "breakfast"
+      },
+      {
+        "day": "Fri",
+        "dishId": 140,
+        "meal": "lunch"
+      },
+      {
+        "day": "Fri",
+        "dishId": 151,
+        "meal": "lunch"
+      },
+      {
+        "day": "Fri",
+        "dishId": 100,
+        "meal": "lunch"
+      },
+      {
+        "day": "Fri",
+        "dishId": 274,
+        "meal": "fruit"
+      },
+      {
+        "day": "Sat",
+        "dishId": 50,
+        "meal": "lunch"
+      },
+      {
+        "day": "Sat",
+        "dishId": 53,
+        "meal": "lunch"
+      },
+      {
+        "day": "Sat",
+        "dishId": 280,
+        "meal": "fruit"
+      }
+    ],
+    "skippedDays": [],
+    "weekStart": "2026-09-14"
+  },
+  {
+    "generatedPlan": [
+      {
+        "day": "Mon",
+        "dishId": 33,
+        "meal": "breakfast"
+      },
+      {
+        "day": "Mon",
+        "dishId": 113,
+        "meal": "lunch"
+      },
+      {
+        "day": "Mon",
+        "dishId": 103,
+        "meal": "lunch"
+      },
+      {
+        "day": "Mon",
+        "dishId": 101,
+        "meal": "lunch"
+      },
+      {
+        "day": "Mon",
+        "dishId": 279,
+        "meal": "fruit"
+      },
+      {
+        "day": "Tue",
+        "dishId": 32,
+        "meal": "breakfast"
+      },
+      {
+        "day": "Tue",
+        "dishId": 111,
+        "meal": "breakfast"
+      },
+      {
+        "day": "Tue",
+        "dishId": 1,
+        "meal": "lunch"
+      },
+      {
+        "day": "Tue",
+        "dishId": 103,
+        "meal": "lunch"
+      },
+      {
+        "day": "Tue",
+        "dishId": 23,
+        "meal": "lunch"
+      },
+      {
+        "day": "Tue",
+        "dishId": 274,
+        "meal": "fruit"
+      },
+      {
+        "day": "Wed",
+        "dishId": 30,
+        "meal": "breakfast"
+      },
+      {
+        "day": "Wed",
+        "dishId": 110,
+        "meal": "breakfast"
+      },
+      {
+        "day": "Wed",
+        "dishId": 241,
+        "meal": "lunch"
+      },
+      {
+        "day": "Wed",
+        "dishId": 103,
+        "meal": "lunch"
+      },
+      {
+        "day": "Wed",
+        "dishId": 52,
+        "meal": "lunch"
+      },
+      {
+        "day": "Wed",
+        "dishId": 280,
+        "meal": "fruit"
+      },
+      {
+        "day": "Thu",
+        "dishId": 273,
+        "meal": "breakfast"
+      },
+      {
+        "day": "Thu",
+        "dishId": 30,
+        "meal": "breakfast"
+      },
+      {
+        "day": "Thu",
+        "dishId": 118,
+        "meal": "lunch"
+      },
+      {
+        "day": "Thu",
+        "dishId": 282,
+        "meal": "lunch"
+      },
+      {
+        "day": "Thu",
+        "dishId": 67,
+        "meal": "lunch"
+      },
+      {
+        "day": "Thu",
+        "dishId": 154,
+        "meal": "fruit"
+      },
+      {
+        "day": "Fri",
+        "dishId": 36,
+        "meal": "breakfast"
+      },
+      {
+        "day": "Fri",
+        "dishId": 112,
+        "meal": "breakfast"
+      },
+      {
+        "day": "Fri",
+        "dishId": 141,
+        "meal": "lunch"
+      },
+      {
+        "day": "Fri",
+        "dishId": 103,
+        "meal": "lunch"
+      },
+      {
+        "day": "Fri",
+        "dishId": 65,
+        "meal": "lunch"
+      },
+      {
+        "day": "Fri",
+        "dishId": 155,
+        "meal": "fruit"
+      },
+      {
+        "day": "Sat",
+        "dishId": 98,
+        "meal": "lunch"
+      },
+      {
+        "day": "Sat",
+        "dishId": 132,
+        "meal": "lunch"
+      },
+      {
+        "day": "Sat",
+        "dishId": 220,
+        "meal": "lunch"
+      },
+      {
+        "day": "Sat",
+        "dishId": 276,
+        "meal": "fruit"
+      }
+    ],
+    "picks": [
+      {
+        "day": "Mon",
+        "dishId": 33,
+        "meal": "breakfast"
+      },
+      {
+        "day": "Mon",
+        "dishId": 113,
+        "meal": "lunch"
+      },
+      {
+        "day": "Mon",
+        "dishId": 103,
+        "meal": "lunch"
+      },
+      {
+        "day": "Mon",
+        "dishId": 101,
+        "meal": "lunch"
+      },
+      {
+        "day": "Mon",
+        "dishId": 279,
+        "meal": "fruit"
+      },
+      {
+        "day": "Tue",
+        "dishId": 32,
+        "meal": "breakfast"
+      },
+      {
+        "day": "Tue",
+        "dishId": 111,
+        "meal": "breakfast"
+      },
+      {
+        "day": "Tue",
+        "dishId": 117,
+        "meal": "lunch"
+      },
+      {
+        "day": "Tue",
+        "dishId": 103,
+        "meal": "lunch"
+      },
+      {
+        "day": "Tue",
+        "dishId": 23,
+        "meal": "lunch"
+      },
+      {
+        "day": "Tue",
+        "dishId": 67,
+        "meal": "lunch"
+      },
+      {
+        "day": "Tue",
+        "dishId": 274,
+        "meal": "fruit"
+      },
+      {
+        "day": "Wed",
+        "dishId": 30,
+        "meal": "breakfast"
+      },
+      {
+        "day": "Wed",
+        "dishId": 39,
+        "meal": "breakfast"
+      },
+      {
+        "day": "Wed",
+        "dishId": 117,
+        "meal": "lunch"
+      },
+      {
+        "day": "Wed",
+        "dishId": 52,
+        "meal": "lunch"
+      },
+      {
+        "day": "Wed",
+        "dishId": 99,
+        "meal": "lunch"
+      },
+      {
+        "day": "Wed",
+        "dishId": 280,
+        "meal": "fruit"
+      },
+      {
+        "day": "Thu",
+        "dishId": 273,
+        "meal": "breakfast"
+      },
+      {
+        "day": "Thu",
+        "dishId": 30,
+        "meal": "breakfast"
+      },
+      {
+        "day": "Thu",
+        "dishId": 118,
+        "meal": "lunch"
+      },
+      {
+        "day": "Thu",
+        "dishId": 282,
+        "meal": "lunch"
+      },
+      {
+        "day": "Thu",
+        "dishId": 11,
+        "meal": "lunch"
+      },
+      {
+        "day": "Thu",
+        "dishId": 154,
+        "meal": "fruit"
+      },
+      {
+        "day": "Fri",
+        "dishId": 38,
+        "meal": "breakfast"
+      },
+      {
+        "day": "Fri",
+        "dishId": 112,
+        "meal": "breakfast"
+      },
+      {
+        "day": "Fri",
+        "dishId": 118,
+        "meal": "lunch"
+      },
+      {
+        "day": "Fri",
+        "dishId": 103,
+        "meal": "lunch"
+      },
+      {
+        "day": "Fri",
+        "dishId": 65,
+        "meal": "lunch"
+      },
+      {
+        "day": "Fri",
+        "dishId": 164,
+        "meal": "lunch"
+      },
+      {
+        "day": "Fri",
+        "dishId": 155,
+        "meal": "fruit"
+      },
+      {
+        "day": "Sat",
+        "dishId": 98,
+        "meal": "lunch"
+      },
+      {
+        "day": "Sat",
+        "dishId": 132,
+        "meal": "lunch"
+      },
+      {
+        "day": "Sat",
+        "dishId": 276,
+        "meal": "fruit"
+      }
+    ],
+    "skippedDays": [],
+    "weekStart": "2026-09-28"
+  },
+  {
+    "generatedPlan": [
+      {
+        "day": "Mon",
+        "dishId": 32,
+        "meal": "breakfast"
+      },
+      {
+        "day": "Mon",
+        "dishId": 110,
+        "meal": "breakfast"
+      },
+      {
+        "day": "Mon",
+        "dishId": 8,
+        "meal": "lunch"
+      },
+      {
+        "day": "Mon",
+        "dishId": 272,
+        "meal": "lunch"
+      },
+      {
+        "day": "Mon",
+        "dishId": 47,
+        "meal": "lunch"
+      },
+      {
+        "day": "Mon",
+        "dishId": 154,
+        "meal": "fruit"
+      },
+      {
+        "day": "Tue",
+        "dishId": 33,
+        "meal": "breakfast"
+      },
+      {
+        "day": "Tue",
+        "dishId": 2,
+        "meal": "lunch"
+      },
+      {
+        "day": "Tue",
+        "dishId": 103,
+        "meal": "lunch"
+      },
+      {
+        "day": "Tue",
+        "dishId": 21,
+        "meal": "lunch"
+      },
+      {
+        "day": "Tue",
+        "dishId": 280,
+        "meal": "fruit"
+      },
+      {
+        "day": "Wed",
+        "dishId": 31,
+        "meal": "breakfast"
+      },
+      {
+        "day": "Wed",
+        "dishId": 16,
+        "meal": "lunch"
+      },
+      {
+        "day": "Wed",
+        "dishId": 43,
+        "meal": "lunch"
+      },
+      {
+        "day": "Wed",
+        "dishId": 155,
+        "meal": "fruit"
+      },
+      {
+        "day": "Thu",
+        "dishId": 273,
+        "meal": "breakfast"
+      },
+      {
+        "day": "Thu",
+        "dishId": 30,
+        "meal": "breakfast"
+      },
+      {
+        "day": "Thu",
+        "dishId": 257,
+        "meal": "lunch"
+      },
+      {
+        "day": "Thu",
+        "dishId": 103,
+        "meal": "lunch"
+      },
+      {
+        "day": "Thu",
+        "dishId": 52,
+        "meal": "lunch"
+      },
+      {
+        "day": "Thu",
+        "dishId": 154,
+        "meal": "fruit"
+      },
+      {
+        "day": "Fri",
+        "dishId": 30,
+        "meal": "breakfast"
+      },
+      {
+        "day": "Fri",
+        "dishId": 111,
+        "meal": "breakfast"
+      },
+      {
+        "day": "Fri",
+        "dishId": 161,
+        "meal": "lunch"
+      },
+      {
+        "day": "Fri",
+        "dishId": 272,
+        "meal": "lunch"
+      },
+      {
+        "day": "Fri",
+        "dishId": 163,
+        "meal": "lunch"
+      },
+      {
+        "day": "Fri",
+        "dishId": 280,
+        "meal": "fruit"
+      },
+      {
+        "day": "Sat",
+        "dishId": 15,
+        "meal": "lunch"
+      },
+      {
+        "day": "Sat",
+        "dishId": 144,
+        "meal": "lunch"
+      },
+      {
+        "day": "Sat",
+        "dishId": 113,
+        "meal": "lunch"
+      },
+      {
+        "day": "Sat",
+        "dishId": 155,
+        "meal": "fruit"
+      }
+    ],
+    "picks": [
+      {
+        "day": "Mon",
+        "dishId": 32,
+        "meal": "breakfast"
+      },
+      {
+        "day": "Mon",
+        "dishId": 110,
+        "meal": "breakfast"
+      },
+      {
+        "day": "Mon",
+        "dishId": 8,
+        "meal": "lunch"
+      },
+      {
+        "day": "Mon",
+        "dishId": 272,
+        "meal": "lunch"
+      },
+      {
+        "day": "Mon",
+        "dishId": 47,
+        "meal": "lunch"
+      },
+      {
+        "day": "Mon",
+        "dishId": 154,
+        "meal": "fruit"
+      },
+      {
+        "day": "Tue",
+        "dishId": 33,
+        "meal": "breakfast"
+      },
+      {
+        "day": "Tue",
+        "dishId": 103,
+        "meal": "lunch"
+      },
+      {
+        "day": "Tue",
+        "dishId": 229,
+        "meal": "lunch"
+      },
+      {
+        "day": "Tue",
+        "dishId": 118,
+        "meal": "lunch"
+      },
+      {
+        "day": "Tue",
+        "dishId": 280,
+        "meal": "fruit"
+      },
+      {
+        "day": "Wed",
+        "dishId": 31,
+        "meal": "breakfast"
+      },
+      {
+        "day": "Wed",
+        "dishId": 16,
+        "meal": "lunch"
+      },
+      {
+        "day": "Wed",
+        "dishId": 155,
+        "meal": "fruit"
+      },
+      {
+        "day": "Thu",
+        "dishId": 31,
+        "meal": "breakfast"
+      },
+      {
+        "day": "Thu",
+        "dishId": 30,
+        "meal": "breakfast"
+      },
+      {
+        "day": "Thu",
+        "dishId": 174,
+        "meal": "lunch"
+      },
+      {
+        "day": "Thu",
+        "dishId": 103,
+        "meal": "lunch"
+      },
+      {
+        "day": "Thu",
+        "dishId": 52,
+        "meal": "lunch"
+      },
+      {
+        "day": "Thu",
+        "dishId": 154,
+        "meal": "fruit"
+      },
+      {
+        "day": "Fri",
+        "dishId": 273,
+        "meal": "breakfast"
+      },
+      {
+        "day": "Fri",
+        "dishId": 99,
+        "meal": "lunch"
+      },
+      {
+        "day": "Fri",
+        "dishId": 280,
+        "meal": "fruit"
+      },
+      {
+        "day": "Sat",
+        "dishId": 50,
+        "meal": "lunch"
+      },
+      {
+        "day": "Sat",
+        "dishId": 155,
+        "meal": "fruit"
+      }
+    ],
+    "skippedDays": [],
+    "weekStart": "2026-10-05"
+  },
+  {
+    "generatedPlan": [
+      {
+        "day": "Mon",
+        "dishId": 34,
+        "meal": "breakfast"
+      },
+      {
+        "day": "Mon",
+        "dishId": 254,
+        "meal": "lunch"
+      },
+      {
+        "day": "Mon",
+        "dishId": 141,
+        "meal": "lunch"
+      },
+      {
+        "day": "Mon",
+        "dishId": 280,
+        "meal": "fruit"
+      },
+      {
+        "day": "Tue",
+        "dishId": 36,
+        "meal": "breakfast"
+      },
+      {
+        "day": "Tue",
+        "dishId": 133,
+        "meal": "breakfast"
+      },
+      {
+        "day": "Tue",
+        "dishId": 1,
+        "meal": "lunch"
+      },
+      {
+        "day": "Tue",
+        "dishId": 103,
+        "meal": "lunch"
+      },
+      {
+        "day": "Tue",
+        "dishId": 52,
+        "meal": "lunch"
+      },
+      {
+        "day": "Tue",
+        "dishId": 155,
+        "meal": "fruit"
+      },
+      {
+        "day": "Wed",
+        "dishId": 87,
+        "meal": "breakfast"
+      },
+      {
+        "day": "Wed",
+        "dishId": 20,
+        "meal": "lunch"
+      },
+      {
+        "day": "Wed",
+        "dishId": 103,
+        "meal": "lunch"
+      },
+      {
+        "day": "Wed",
+        "dishId": 10,
+        "meal": "lunch"
+      },
+      {
+        "day": "Wed",
+        "dishId": 154,
+        "meal": "fruit"
+      },
+      {
+        "day": "Thu",
+        "dishId": 273,
+        "meal": "breakfast"
+      },
+      {
+        "day": "Thu",
+        "dishId": 30,
+        "meal": "breakfast"
+      },
+      {
+        "day": "Thu",
+        "dishId": 113,
+        "meal": "lunch"
+      },
+      {
+        "day": "Thu",
+        "dishId": 103,
+        "meal": "lunch"
+      },
+      {
+        "day": "Thu",
+        "dishId": 6,
+        "meal": "lunch"
+      },
+      {
+        "day": "Thu",
+        "dishId": 280,
+        "meal": "fruit"
+      },
+      {
+        "day": "Fri",
+        "dishId": 30,
+        "meal": "breakfast"
+      },
+      {
+        "day": "Fri",
+        "dishId": 112,
+        "meal": "breakfast"
+      },
+      {
+        "day": "Fri",
+        "dishId": 15,
+        "meal": "lunch"
+      },
+      {
+        "day": "Fri",
+        "dishId": 128,
+        "meal": "lunch"
+      },
+      {
+        "day": "Fri",
+        "dishId": 155,
+        "meal": "fruit"
+      },
+      {
+        "day": "Sat",
+        "dishId": 69,
+        "meal": "lunch"
+      },
+      {
+        "day": "Sat",
+        "dishId": 132,
+        "meal": "lunch"
+      },
+      {
+        "day": "Sat",
+        "dishId": 52,
+        "meal": "lunch"
+      },
+      {
+        "day": "Sat",
+        "dishId": 154,
+        "meal": "fruit"
+      }
+    ],
+    "picks": [
+      {
+        "day": "Mon",
+        "dishId": 34,
+        "meal": "breakfast"
+      },
+      {
+        "day": "Mon",
+        "dishId": 254,
+        "meal": "lunch"
+      },
+      {
+        "day": "Mon",
+        "dishId": 141,
+        "meal": "lunch"
+      },
+      {
+        "day": "Mon",
+        "dishId": 280,
+        "meal": "fruit"
+      },
+      {
+        "day": "Tue",
+        "dishId": 36,
+        "meal": "breakfast"
+      },
+      {
+        "day": "Tue",
+        "dishId": 133,
+        "meal": "breakfast"
+      },
+      {
+        "day": "Tue",
+        "dishId": 1,
+        "meal": "lunch"
+      },
+      {
+        "day": "Tue",
+        "dishId": 103,
+        "meal": "lunch"
+      },
+      {
+        "day": "Tue",
+        "dishId": 52,
+        "meal": "lunch"
+      },
+      {
+        "day": "Tue",
+        "dishId": 155,
+        "meal": "fruit"
+      },
+      {
+        "day": "Wed",
+        "dishId": 33,
+        "meal": "breakfast"
+      },
+      {
+        "day": "Wed",
+        "dishId": 8,
+        "meal": "lunch"
+      },
+      {
+        "day": "Wed",
+        "dishId": 272,
+        "meal": "lunch"
+      },
+      {
+        "day": "Wed",
+        "dishId": 10,
+        "meal": "lunch"
+      },
+      {
+        "day": "Wed",
+        "dishId": 154,
+        "meal": "fruit"
+      },
+      {
+        "day": "Thu",
+        "dishId": 273,
+        "meal": "breakfast"
+      },
+      {
+        "day": "Thu",
+        "dishId": 30,
+        "meal": "breakfast"
+      },
+      {
+        "day": "Thu",
+        "dishId": 113,
+        "meal": "lunch"
+      },
+      {
+        "day": "Thu",
+        "dishId": 103,
+        "meal": "lunch"
+      },
+      {
+        "day": "Thu",
+        "dishId": 6,
+        "meal": "lunch"
+      },
+      {
+        "day": "Thu",
+        "dishId": 280,
+        "meal": "fruit"
+      },
+      {
+        "day": "Fri",
+        "dishId": 30,
+        "meal": "breakfast"
+      },
+      {
+        "day": "Fri",
+        "dishId": 112,
+        "meal": "breakfast"
+      },
+      {
+        "day": "Fri",
+        "dishId": 15,
+        "meal": "lunch"
+      },
+      {
+        "day": "Fri",
+        "dishId": 128,
+        "meal": "lunch"
+      },
+      {
+        "day": "Fri",
+        "dishId": 155,
+        "meal": "fruit"
+      },
+      {
+        "day": "Sat",
+        "dishId": 69,
+        "meal": "lunch"
+      },
+      {
+        "day": "Sat",
+        "dishId": 132,
+        "meal": "lunch"
+      },
+      {
+        "day": "Sat",
+        "dishId": 52,
+        "meal": "lunch"
+      },
+      {
+        "day": "Sat",
+        "dishId": 154,
+        "meal": "fruit"
+      }
+    ],
+    "skippedDays": [],
+    "weekStart": "2026-10-12"
+  },
+  {
+    "generatedPlan": [
+      {
+        "day": "Mon",
+        "dishId": 38,
+        "meal": "breakfast"
+      },
+      {
+        "day": "Mon",
+        "dishId": 110,
+        "meal": "breakfast"
+      },
+      {
+        "day": "Mon",
+        "dishId": 189,
+        "meal": "lunch"
+      },
+      {
+        "day": "Mon",
+        "dishId": 219,
+        "meal": "lunch"
+      },
+      {
+        "day": "Mon",
+        "dishId": 155,
+        "meal": "fruit"
+      },
+      {
+        "day": "Tue",
+        "dishId": 30,
+        "meal": "breakfast"
+      },
+      {
+        "day": "Tue",
+        "dishId": 112,
+        "meal": "breakfast"
+      },
+      {
+        "day": "Tue",
+        "dishId": 65,
+        "meal": "lunch"
+      },
+      {
+        "day": "Tue",
+        "dishId": 103,
+        "meal": "lunch"
+      },
+      {
+        "day": "Tue",
+        "dishId": 287,
+        "meal": "lunch"
+      },
+      {
+        "day": "Tue",
+        "dishId": 154,
+        "meal": "fruit"
+      },
+      {
+        "day": "Wed",
+        "dishId": 32,
+        "meal": "breakfast"
+      },
+      {
+        "day": "Wed",
+        "dishId": 111,
+        "meal": "breakfast"
+      },
+      {
+        "day": "Wed",
+        "dishId": 236,
+        "meal": "lunch"
+      },
+      {
+        "day": "Wed",
+        "dishId": 282,
+        "meal": "lunch"
+      },
+      {
+        "day": "Wed",
+        "dishId": 52,
+        "meal": "lunch"
+      },
+      {
+        "day": "Wed",
+        "dishId": 280,
+        "meal": "fruit"
+      },
+      {
+        "day": "Thu",
+        "dishId": 273,
+        "meal": "breakfast"
+      },
+      {
+        "day": "Thu",
+        "dishId": 30,
+        "meal": "breakfast"
+      },
+      {
+        "day": "Thu",
+        "dishId": 76,
+        "meal": "lunch"
+      },
+      {
+        "day": "Thu",
+        "dishId": 103,
+        "meal": "lunch"
+      },
+      {
+        "day": "Thu",
+        "dishId": 21,
+        "meal": "lunch"
+      },
+      {
+        "day": "Thu",
+        "dishId": 155,
+        "meal": "fruit"
+      },
+      {
+        "day": "Fri",
+        "dishId": 85,
+        "meal": "breakfast"
+      },
+      {
+        "day": "Fri",
+        "dishId": 134,
+        "meal": "lunch"
+      },
+      {
+        "day": "Fri",
+        "dishId": 151,
+        "meal": "lunch"
+      },
+      {
+        "day": "Fri",
+        "dishId": 154,
+        "meal": "fruit"
+      },
+      {
+        "day": "Sat",
+        "dishId": 179,
+        "meal": "lunch"
+      },
+      {
+        "day": "Sat",
+        "dishId": 131,
+        "meal": "lunch"
+      },
+      {
+        "day": "Sat",
+        "dishId": 118,
+        "meal": "lunch"
+      },
+      {
+        "day": "Sat",
+        "dishId": 280,
+        "meal": "fruit"
+      }
+    ],
+    "picks": [
+      {
+        "day": "Mon",
+        "dishId": 38,
+        "meal": "breakfast"
+      },
+      {
+        "day": "Mon",
+        "dishId": 110,
+        "meal": "breakfast"
+      },
+      {
+        "day": "Mon",
+        "dishId": 189,
+        "meal": "lunch"
+      },
+      {
+        "day": "Mon",
+        "dishId": 219,
+        "meal": "lunch"
+      },
+      {
+        "day": "Mon",
+        "dishId": 155,
+        "meal": "fruit"
+      },
+      {
+        "day": "Tue",
+        "dishId": 30,
+        "meal": "breakfast"
+      },
+      {
+        "day": "Tue",
+        "dishId": 112,
+        "meal": "breakfast"
+      },
+      {
+        "day": "Tue",
+        "dishId": 65,
+        "meal": "lunch"
+      },
+      {
+        "day": "Tue",
+        "dishId": 103,
+        "meal": "lunch"
+      },
+      {
+        "day": "Tue",
+        "dishId": 287,
+        "meal": "lunch"
+      },
+      {
+        "day": "Tue",
+        "dishId": 154,
+        "meal": "fruit"
+      },
+      {
+        "day": "Wed",
+        "dishId": 32,
+        "meal": "breakfast"
+      },
+      {
+        "day": "Wed",
+        "dishId": 111,
+        "meal": "breakfast"
+      },
+      {
+        "day": "Wed",
+        "dishId": 236,
+        "meal": "lunch"
+      },
+      {
+        "day": "Wed",
+        "dishId": 282,
+        "meal": "lunch"
+      },
+      {
+        "day": "Wed",
+        "dishId": 52,
+        "meal": "lunch"
+      },
+      {
+        "day": "Wed",
+        "dishId": 280,
+        "meal": "fruit"
+      },
+      {
+        "day": "Thu",
+        "dishId": 273,
+        "meal": "breakfast"
+      },
+      {
+        "day": "Thu",
+        "dishId": 30,
+        "meal": "breakfast"
+      },
+      {
+        "day": "Thu",
+        "dishId": 76,
+        "meal": "lunch"
+      },
+      {
+        "day": "Thu",
+        "dishId": 103,
+        "meal": "lunch"
+      },
+      {
+        "day": "Thu",
+        "dishId": 21,
+        "meal": "lunch"
+      },
+      {
+        "day": "Thu",
+        "dishId": 155,
+        "meal": "fruit"
+      },
+      {
+        "day": "Fri",
+        "dishId": 85,
+        "meal": "breakfast"
+      },
+      {
+        "day": "Fri",
+        "dishId": 134,
+        "meal": "lunch"
+      },
+      {
+        "day": "Fri",
+        "dishId": 151,
+        "meal": "lunch"
+      },
+      {
+        "day": "Fri",
+        "dishId": 154,
+        "meal": "fruit"
+      },
+      {
+        "day": "Sat",
+        "dishId": 179,
+        "meal": "lunch"
+      },
+      {
+        "day": "Sat",
+        "dishId": 131,
+        "meal": "lunch"
+      },
+      {
+        "day": "Sat",
+        "dishId": 118,
+        "meal": "lunch"
+      },
+      {
+        "day": "Sat",
+        "dishId": 280,
+        "meal": "fruit"
+      }
+    ],
+    "skippedDays": [],
+    "weekStart": "2026-10-19"
+  }
+]
