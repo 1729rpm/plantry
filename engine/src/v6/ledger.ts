@@ -475,6 +475,29 @@ export function chargePlanPresence(
   return next;
 }
 
+/**
+ * §3.1's gap-week clamp: every dish ledger entry and every §3.2 presence ledger entry
+ * above `cap` comes down to `cap`; everything at or below it, negatives included, is
+ * left exactly as it is.
+ *
+ * Applied after the accrual of each replayed week that has no `currentWeek` row (a
+ * week the household paused generation). A pause must not bank servings: with no
+ * plan to charge, every staple would otherwise accrue unpaid for the whole gap and
+ * come back with several servings banked, enough to clear §3's repeat guard on most
+ * of the week's slots. The cold-start cap is the spec's own ceiling for banked
+ * servings, so a gap is held to it exactly as the cutover seed is. The clamp only
+ * bites above the cap and is monotone, so clamping after every gap week equals
+ * clamping once at the end of the gap; and a dish the household over-ate before the
+ * pause (a negative deficit) still recovers over the gap by its full accrual.
+ */
+export function clampToCap(ledger: Ledger, cap: number): Ledger {
+  const next = new Map(ledger.deficits);
+  for (const [key, value] of next) {
+    if (value > cap) next.set(key, cap);
+  }
+  return freeze(next);
+}
+
 /** Everything `replayLedger` reads. */
 export interface ReplayLedgerArgs {
   /** Every record week before the week being generated; need not be sorted (§2.1). */
@@ -495,8 +518,8 @@ export interface ReplayLedgerArgs {
    * Optional and additive to the shape the phase plan fixed. Without it the replay
    * runs through the last record week, which is right whenever the generating week
    * directly follows the record; passing it also replays the accrual of any gap
-   * weeks between the last record row and the generating week (§3.1's "a week with
-   * no `currentWeek` row accrues only").
+   * weeks between the last record row and the generating week (§3.1: a week with no
+   * `currentWeek` row accrues, then is clamped to the cold-start cap).
    */
   weekStart?: string;
 }
@@ -508,7 +531,8 @@ export interface ReplayLedgerArgs {
  * the cutover week up to (not including) the generating week. Each step accrues
  * against the record as it stood before that week, charges what the engine placed
  * that week, and reconciles that week's as-eaten rows. A week with no record row
- * accrues only.
+ * accrues and is then clamped to the cold-start cap (`clampToCap`), so a pause in
+ * generation never banks more than one serving per ledger.
  *
  * **Every replayed week is replayed in its own season.** A replay can span a season
  * boundary, and §3 says an out-of-season dish neither accrues nor decays while §2.2
@@ -526,7 +550,9 @@ export interface ReplayLedgerArgs {
  * track the record as it stands, the split `frozenRatesStats` states; the fruit season scope is
  * still evaluated per replayed week's season against the fixed record, and each
  * season's rate derivation is cached so the loop stays cheap),
- * `coldStartCap` (the seed cap, per dish or `"pool"`), `seedOptionalPools` (seed every
+ * `coldStartCap` (the seed cap, per dish or `"pool"`; a numeric cap is also the
+ * gap-week clamp, while `"pool"` clamps gap weeks at `DEFAULT_COLD_START_CAP`, because
+ * the pool cap is a seed-time scope budget with no per-dish meaning), `seedOptionalPools` (seed every
  * dish present in a scope, not only the structural ones), and `rateFormula` (§14
  * item 1). `familyGovernor` is stream C's and is not read here.
  *
@@ -557,6 +583,7 @@ export function replayLedger(args: ReplayLedgerArgs): Ledger {
     ? new Set(cutoverStats.perDish.keys())
     : structuralDishIds;
   const cap = variant?.coldStartCap ?? DEFAULT_COLD_START_CAP;
+  const gapCap = cap === "pool" ? DEFAULT_COLD_START_CAP : cap;
   let ledger = seedLedger(
     cutoverStats,
     cutoverWeek,
@@ -620,7 +647,12 @@ export function replayLedger(args: ReplayLedgerArgs): Ledger {
     ledger = accrue(ledger, stats, eligibleIn(weekSeason), PLANNED_OCCASIONS);
 
     const row = sorted.find((candidate) => candidate.weekStart === week);
-    if (!row) continue;
+    if (!row) {
+      // §3.1: a week with no `currentWeek` row accrues, then is clamped to the
+      // cold-start cap, so a pause in generation cannot bank servings (`clampToCap`).
+      ledger = clampToCap(ledger, gapCap);
+      continue;
+    }
 
     const planned = countedPicksOfWeek(row, "planned", library, weekSeason, fruitAllSeason);
     for (const entry of planned) ledger = charge(ledger, entry.pick.dishId, entry.scope);

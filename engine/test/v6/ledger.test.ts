@@ -24,6 +24,7 @@ import {
   charge,
   chargePlanPresence,
   chargePresence,
+  clampToCap,
   deficitIn,
   emptyLedger,
   presenceDays,
@@ -34,7 +35,12 @@ import {
   replayLedger,
   seedLedger,
 } from "../../src/v6/ledger.js";
-import { deriveOccasionSeries, deriveRecordStats, rateIn } from "../../src/v6/record.js";
+import {
+  countedPicksOfWeek,
+  deriveOccasionSeries,
+  deriveRecordStats,
+  rateIn,
+} from "../../src/v6/record.js";
 import { loadLiveData } from "../loadLive.js";
 
 const fixturesDir = resolve(dirname(fileURLToPath(import.meta.url)), "fixtures");
@@ -301,9 +307,17 @@ describe("the replay (§3.1)", () => {
       weekStart: "2026-08-24",
     });
     // The week of 2026-08-17 placed fish tikka and the household swapped it for a
-    // chicken gravy: one charge each, and no refund for the swap-away.
+    // chicken gravy: one charge each, and no refund for the swap-away. The
+    // counterfactual carries an empty row for that week, so it accrues the same
+    // uncapped amount (a week with no row would be clamped by §3.1) and charges nothing.
+    const emptyRow: RecordWeek = {
+      weekStart: CUTOVER,
+      picks: [],
+      skippedDays: [],
+      generatedPlan: [],
+    };
     const noWeek = replayLedger({
-      record,
+      record: [...record, emptyRow],
       library,
       season: SEASON,
       cutoverWeek: CUTOVER,
@@ -320,9 +334,9 @@ describe("the replay (§3.1)", () => {
     );
   });
 
-  it("accrues only for a week with no record row", () => {
+  it("accrues, then clamps to the cold-start cap, for a week with no record row", () => {
     // The record has no row for 2026-08-24, so that week must add exactly one week of
-    // accrual and charge nothing.
+    // accrual, charge nothing, and then hold every ledger to one banked serving.
     const base = {
       record: full,
       library,
@@ -337,8 +351,106 @@ describe("the replay (§3.1)", () => {
       library,
       SEASON,
     );
-    const expected = accrue(throughGap, statsBeforeGap, ELIGIBLE, PLANNED_OCCASIONS);
-    expect(serialize(pastGap)).toBe(serialize(expected));
+    const accrued = accrue(throughGap, statsBeforeGap, ELIGIBLE, PLANNED_OCCASIONS);
+    // The clamp bites on this record: without it some ledger banks more than one.
+    expect(Math.max(...accrued.deficits.values())).toBeGreaterThan(1);
+    expect(serialize(pastGap)).toBe(serialize(clampToCap(accrued, 1)));
+  });
+
+  describe("a multi-week pause in generation (§3.1 gap clamp)", () => {
+    // The last record row is 2026-09-07; 2026-09-14 and 09-21 have no row, and the
+    // generating week 2026-09-28 is still Monsoon, so the replay walks two gap weeks
+    // in one season.
+    const base = {
+      record: full,
+      library,
+      season: SEASON,
+      cutoverWeek: CUTOVER,
+      structuralDishIds: STRUCTURAL,
+    };
+    const GAP_WEEKS = 2;
+    const beforeGap = replayLedger({ ...base, weekStart: "2026-09-14" });
+    const afterGap = replayLedger({ ...base, weekStart: "2026-09-28" });
+    // No record row lands during the gap, so every gap week accrues against one stats.
+    const statsInGap = deriveRecordStats(full, library, SEASON);
+    let unclamped = beforeGap;
+    for (let index = 0; index < GAP_WEEKS; index += 1) {
+      unclamped = accrue(unclamped, statsInGap, ELIGIBLE, PLANNED_OCCASIONS);
+    }
+
+    it("banks at most one serving in every dish ledger and every presence ledger", () => {
+      // Without the clamp a staple banks several servings over the pause.
+      expect(deficitIn(unclamped, ROTI, "weekdayLunch")).toBeGreaterThan(2);
+      for (const [key, value] of afterGap.deficits) {
+        expect(value, key).toBeLessThanOrEqual(1);
+      }
+      expect(deficitIn(afterGap, ROTI, "weekdayLunch")).toBe(1);
+      for (const scope of ["weekdayLunch", "saturday"] as const) {
+        expect(afterGap.deficits.has(presenceKey(scope))).toBe(true);
+        expect(presenceDeficitIn(afterGap, scope)).toBeLessThanOrEqual(1);
+      }
+      // A presence ledger is clamped exactly as a dish ledger is.
+      expect(presenceDeficitIn(unclamped, "weekdayLunch")).toBeGreaterThan(1);
+      expect(presenceDeficitIn(afterGap, "weekdayLunch")).toBe(1);
+    });
+
+    it("leaves a negative deficit to recover by its full accrual", () => {
+      // A dish the household over-ate before the pause rises by every gap week's
+      // accrual: the clamp only ever brings a value down to the cap.
+      const recovering = [...beforeGap.deficits].filter(
+        ([key, value]) => value < 0 && (unclamped.deficits.get(key) as number) <= 1,
+      );
+      const rising = recovering.filter(
+        ([key, value]) => (unclamped.deficits.get(key) as number) > value,
+      );
+      expect(rising.length).toBeGreaterThan(0);
+      for (const [key] of recovering) {
+        expect(afterGap.deficits.get(key), key).toBe(unclamped.deficits.get(key));
+      }
+    });
+
+    it("clamps at a numeric coldStartCap variant, and at one serving under the pool variant", () => {
+      for (const cap of [0.5, 2]) {
+        const capped = replayLedger({
+          ...base,
+          weekStart: "2026-09-28",
+          variant: { coldStartCap: cap },
+        });
+        const values = [...capped.deficits.values()];
+        expect(Math.max(...values)).toBe(cap);
+      }
+      const pool = replayLedger({
+        ...base,
+        weekStart: "2026-09-28",
+        variant: { coldStartCap: "pool" },
+      });
+      expect(Math.max(...pool.deficits.values())).toBe(1);
+    });
+  });
+
+  it("leaves a week with a record row uncapped", () => {
+    // The week of 2026-08-17 has a row: it accrues uncapped, is charged by its plan
+    // and its presence, and is reconciled, exactly as before any gap rule. A
+    // high-rate staple banks more than one serving after accrual and keeps it.
+    const week = full.find((row) => row.weekStart === CUTOVER) as RecordWeek;
+    const seeded = seedLedger(stats, CUTOVER, STRUCTURAL, 1, series);
+    const accrued = accrue(seeded, stats, ELIGIBLE, PLANNED_OCCASIONS);
+    expect(deficitIn(accrued, ROTI, "weekdayLunch")).toBeGreaterThan(1);
+    let expected = accrued;
+    for (const entry of countedPicksOfWeek(week, "planned", library, SEASON, false)) {
+      expected = charge(expected, entry.pick.dishId, entry.scope);
+    }
+    expected = chargePlanPresence(expected, week, library, SEASON);
+    expected = reconcile(expected, week, library, SEASON);
+    const replayed = replayLedger({
+      record: full,
+      library,
+      season: SEASON,
+      cutoverWeek: CUTOVER,
+      structuralDishIds: STRUCTURAL,
+      weekStart: "2026-08-24",
+    });
+    expect(serialize(replayed)).toBe(serialize(expected));
   });
 
   it("stops before the generating week, leaving its accrual to the caller", () => {
@@ -413,8 +525,10 @@ describe("the replay (§3.1)", () => {
   });
 
   it("honours the sinceFirstEaten rate variant", () => {
+    // `full` carries a row for the cutover week, so its accrual is not clamped and the
+    // two rate formulas' accruals stay visible.
     const base = {
-      record,
+      record: full,
       library,
       season: SEASON,
       cutoverWeek: CUTOVER,
@@ -461,12 +575,19 @@ describe("a replay that crosses a season boundary (§2.2, §3)", () => {
     fruitWeek("2026-09-14", MANGO),
     fruitWeek("2026-10-05", BANANA),
   ];
+  // These cases measure the per-week season, not §3.1's gap clamp, and most of their
+  // weeks are gap weeks. A numeric `coldStartCap` is also the gap clamp, so a high
+  // one lifts the clamp out of the way and leaves every accrual visible. The seed is
+  // untouched by it: mango's last bowl falls in the week before the cutover, and
+  // banana has no row before it.
+  const NO_CLAMP = { coldStartCap: 100 };
   const base = {
     record: crossing,
     library,
     season: "Winter" as Season,
     cutoverWeek: "2026-09-07",
     structuralDishIds: STRUCTURAL,
+    variant: NO_CLAMP,
   };
 
   it("freezes a Monsoon-only fruit across the Winter weeks", () => {
@@ -501,12 +622,12 @@ describe("a replay that crosses a season boundary (§2.2, §3)", () => {
     const frozen = replayLedger({
       ...base,
       weekStart: "2026-10-26",
-      variant: { frozenRates: true },
+      variant: { ...NO_CLAMP, frozenRates: true },
     });
     const frozenAtWinterStart = replayLedger({
       ...base,
       weekStart: "2026-10-05",
-      variant: { frozenRates: true },
+      variant: { ...NO_CLAMP, frozenRates: true },
     });
     expect(deficitIn(frozen, MANGO, "fruit")).toBe(deficitIn(frozenAtWinterStart, MANGO, "fruit"));
     expect(deficitIn(frozen, MANGO, "fruit")).toBeCloseTo(12, 10);
@@ -624,11 +745,10 @@ describe("§3.2 presence ledgers", () => {
       weekStart: "2026-08-24",
     });
     // One accrual of the cutover week, nothing charged: no record week sits at or
-    // after the cutover, so §3.1 accrues only.
-    expect(presenceDeficitIn(replayed, "weekdayLunch")).toBeCloseTo(
-      (stats.presenceRate.weekdayLunch ?? 0) * PLANNED_OCCASIONS.weekdayLunch,
-      6,
-    );
+    // after the cutover, so §3.1 accrues and then clamps to the cold-start cap.
+    const accrual = (stats.presenceRate.weekdayLunch ?? 0) * PLANNED_OCCASIONS.weekdayLunch;
+    expect(accrual).toBeGreaterThan(1);
+    expect(presenceDeficitIn(replayed, "weekdayLunch")).toBe(1);
     expect(replayed.deficits.has(presenceKey("weekdayLunch"))).toBe(true);
     // Adversarial: nothing in the library can produce the reserved key, because a
     // dish key's first segment is always a decimal id.
